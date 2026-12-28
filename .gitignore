@@ -1,0 +1,9 @@
+# Local / generated files (never commit credentials)
+*.bak
+*.log
+*.tmp
+opencode.jsonc
+.env
+.env.*
+.DS_Store
+Thumbs.db

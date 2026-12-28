@@ -1,0 +1,15 @@
+// Snippet for OpenCode global config: %USERPROFILE%\.config\opencode\opencode.jsonc
+// Merge the "mcp" block below into your existing config file (keep your providers / other settings).
+// setup.ps1 does this automatically. Docs: https://opencode.ai/docs/mcp-servers/
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "burp": {
+        "type": "remote",
+        "url": "http://127.0.0.1:9876/mcp",
+        "oauth": false
+      }
+    }
+  }
+}
