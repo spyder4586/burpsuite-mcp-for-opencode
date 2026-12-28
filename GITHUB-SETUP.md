@@ -141,8 +141,8 @@ git push
 
 - **Releases:** GitHub → repo → **Releases** → *Draft a new release* → tag `v1.4.1` →
   attach the `.bapp` as a release asset if you want a direct download link.
-- **License:** if you want others to reuse it, add a `LICENSE` file
-  (the BApp itself is © PortSwigger Ltd.; the scripts/docs here are yours to license).
+- **License:** already included – the scripts/docs are under the **MIT License** (`LICENSE`);
+  the BApp itself remains © PortSwigger Ltd. under its own terms.
 - **Repo topics:** `burp-suite`, `mcp`, `model-context-protocol`, `opencode`, `bapp`.
 
 ---

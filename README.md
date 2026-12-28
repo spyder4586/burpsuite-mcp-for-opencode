@@ -11,6 +11,7 @@ that speaks MCP (OpenCode, Claude Desktop, Cursor, ...) on another Windows machi
 | `opencode-burp-mcp.jsonc` | The exact OpenCode config snippet, if you prefer to edit the config by hand. |
 | `test-mcp.ps1` | Verifies the MCP server is up: opens a session, lists all 24 tools, calls `base64_encode`. No dependencies besides `curl.exe` (built into Windows 10+). |
 | `GITHUB-SETUP.md` | How to publish this folder to GitHub and install it from the repo on another machine. |
+| `LICENSE` | MIT license for the scripts and docs in this kit. |
 | `.gitignore` | Keeps local configs, backups and logs out of git. |
 | `README.md` | This file. |
 
@@ -177,3 +178,9 @@ clone on another PC, update later). Short version:
 - `setup.ps1` never touches Burp's own config files – only the `.bapp` copy and OpenCode's config.
 - Tested on: Windows 11, Burp Suite Community **v2026.12.4**, OpenCode **v2.6.7**, MCP Server BApp **v1.4.1**
   (protocol `2025-03-26`, Streamable HTTP).
+
+## License
+
+The scripts and documentation in this kit are released under the **MIT License** – see [LICENSE](LICENSE).
+The bundled `burp-mcp-server-1.4.1.bapp` is the official PortSwigger BApp and remains
+© PortSwigger Ltd. under its own terms.
